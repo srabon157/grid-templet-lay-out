@@ -1,0 +1,70 @@
+.header , .nav, .main, .sidebar , .advartaice, .footer {
+
+    background-color: bisque;
+    border: 2px solid tomato;
+    padding: 10px;
+    border-radius: 10px;
+    gap: 30px;
+}
+
+.header {
+
+    grid-area: header;
+}
+.nav {
+    grid-area: nav;
+}
+.hami{
+
+    margin-top: 20px;
+}
+.sidebar {
+
+    grid-area: sidebar;
+}
+.advartaice {
+
+    grid-area: advartaice ;
+    margin-top: 10px;
+}
+.footer {
+    grid-area: footer;
+}
+.container {
+
+    display: grid;
+    gap: 20px;
+    grid-template-areas: 
+    "header  header  header  header"
+    "nav     main    main    sidebar" 
+    "nav     main    main    advartaice" 
+    "footer  footer  footer   footer   ";
+}
+
+@media screen and (max-width:576px) {
+        .container{
+
+            grid-template-areas:  
+            "header"
+            "nav"
+            "main"
+            "sidebar"
+            "advartaice"
+            "footer" ;
+        }
+
+}
+
+@media screen and (min-width:576px) and (max-width:992px) {
+
+          .container{
+
+            grid-template-areas:  
+            "header  header  header"
+            "nav     nav     nav"
+            "sidebar main    main"
+            "advartaice footer     footer"
+             ;
+        }
+    
+}
